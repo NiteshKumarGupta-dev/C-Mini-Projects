@@ -2,10 +2,10 @@
 
 # ⚡ C-Mini-Projects
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![GCC](https://img.shields.io/badge/GCC-COMPILER-222?style=for-the-badge)
-![CLI](https://img.shields.io/badge/INTERFACE-CLI-333?style=for-the-badge)
-![Status](https://img.shields.io/badge/STATUS-ACTIVE-16a34a?style=for-the-badge)
+![C](https://img.shields.io/badge/-C-00599C?logo=c&logoColor=white)
+![GCC](https://img.shields.io/badge/GCC-COMPILER-2ea44f)
+![CLI](https://img.shields.io/badge/INTERFACE-CLI-f59e0b)
+![Status](https://img.shields.io/badge/STATUS-ACTIVE-16a34a)
 
 *Compact terminal games & tools built in C.*
 
